@@ -1,0 +1,35 @@
+{
+ "task": "kitchen",
+ "task_version": 2,
+ "method": "ars-v2t",
+ "date": "2026-12-28T20-40-48",
+ "record_eligible": true,
+ "progress": 0.0675,
+ "score": 0.0,
+ "successes": 0,
+ "episodes": 100,
+ "ms_per_action": 0.005,
+ "steps_lost_to_latency": 0,
+ "clock": "real",
+ "policy_setup_s": 0.0,
+ "time_s": 112.0,
+ "price_usd": 0.0,
+ "price_setup_usd": 0.0,
+ "price_eval_usd": 0.0,
+ "compute_cpu_s": 800.5,
+ "llm_calls": 0,
+ "tokens_in": 0,
+ "tokens_out": 0,
+ "llms": [
+  "none"
+ ],
+ "effort": null,
+ "tags": [
+  "train",
+  "human-written"
+ ],
+ "hardware": "Apple M5 Pro",
+ "commit": "af0330d",
+ "error": null,
+ "command": "python -m speedruns.rerun --task kitchen --method ars-v2t"
+}

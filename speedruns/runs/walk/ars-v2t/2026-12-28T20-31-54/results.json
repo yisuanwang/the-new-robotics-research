@@ -1,0 +1,35 @@
+{
+ "task": "walk",
+ "task_version": 1,
+ "method": "ars-v2t",
+ "date": "2026-12-28T20-31-54",
+ "record_eligible": true,
+ "progress": 1.0,
+ "score": 1.0,
+ "successes": 100,
+ "episodes": 100,
+ "ms_per_action": 0.004,
+ "steps_lost_to_latency": 0,
+ "clock": "real",
+ "policy_setup_s": 0.0,
+ "time_s": 7.4,
+ "price_usd": 0.0,
+ "price_setup_usd": 0.0,
+ "price_eval_usd": 0.0,
+ "compute_cpu_s": 41.6,
+ "llm_calls": 0,
+ "tokens_in": 0,
+ "tokens_out": 0,
+ "llms": [
+  "none"
+ ],
+ "effort": null,
+ "tags": [
+  "train",
+  "human-written"
+ ],
+ "hardware": "Apple M5 Pro",
+ "commit": "af0330d",
+ "error": null,
+ "command": "python -m speedruns.rerun --task walk --method ars-v2t"
+}

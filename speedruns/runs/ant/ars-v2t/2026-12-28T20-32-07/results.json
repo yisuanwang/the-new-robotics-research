@@ -1,0 +1,35 @@
+{
+ "task": "ant",
+ "task_version": 1,
+ "method": "ars-v2t",
+ "date": "2026-12-28T20-32-07",
+ "record_eligible": true,
+ "progress": 0.9947,
+ "score": 0.98,
+ "successes": 98,
+ "episodes": 100,
+ "ms_per_action": 0.004,
+ "steps_lost_to_latency": 0,
+ "clock": "real",
+ "policy_setup_s": 0.0,
+ "time_s": 37.7,
+ "price_usd": 0.0,
+ "price_setup_usd": 0.0,
+ "price_eval_usd": 0.0,
+ "compute_cpu_s": 224.1,
+ "llm_calls": 0,
+ "tokens_in": 0,
+ "tokens_out": 0,
+ "llms": [
+  "none"
+ ],
+ "effort": null,
+ "tags": [
+  "train",
+  "human-written"
+ ],
+ "hardware": "Apple M5 Pro",
+ "commit": "af0330d",
+ "error": null,
+ "command": "python -m speedruns.rerun --task ant --method ars-v2t"
+}
